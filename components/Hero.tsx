@@ -49,17 +49,16 @@ export default function Hero() {
           <figure className="mt-9 flex max-w-[52ch] items-center gap-4 border-t border-[var(--color-border)] pt-7">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/stills/scott-face.webp"
+              src="/stills/bradley-face.webp"
               alt=""
-              className="h-[60px] w-[60px] flex-none rounded-full object-cover"
+              className="h-[84px] w-[84px] flex-none rounded-full object-cover"
             />
             <div>
-              <blockquote className="font-[family-name:var(--font-display)] text-[17px] font-medium leading-[1.4]">
-                &ldquo;Very talented and very good, and I recommend them without
-                reservation.&rdquo;
+              <blockquote className="font-[family-name:var(--font-display)] text-[20px] font-medium leading-[1.35]">
+                &ldquo;Second to none. I&apos;m so pleased with your work.&rdquo;
               </blockquote>
               <figcaption className="mt-1 text-sm text-[var(--color-muted)]">
-                Scott Nathan, Host of the Bad Decisions Podcast
+                Bradley Clark, Work Your Career Wednesday
               </figcaption>
             </div>
           </figure>

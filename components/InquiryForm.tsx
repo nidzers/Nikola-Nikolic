@@ -107,10 +107,11 @@ export default function InquiryForm() {
             </a>
             <figure className="mt-10 border-t border-[var(--color-border)] pt-7 max-lg:hidden">
               <blockquote className="font-[family-name:var(--font-display)] text-[19px] font-medium leading-[1.35]">
-                &ldquo;Second to none. I&apos;m so pleased with your work.&rdquo;
+                &ldquo;Very talented and very good, and I recommend them without
+                reservation.&rdquo;
               </blockquote>
               <figcaption className="mt-2 text-sm text-[var(--color-muted)]">
-                Bradley Clark
+                Scott Nathan, Host of the Bad Decisions Podcast
               </figcaption>
             </figure>
           </div>

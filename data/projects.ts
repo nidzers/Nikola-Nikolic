@@ -111,13 +111,19 @@ const client = (
 // Quotes are the clients' own words from these videos.
 export const videoTestimonials: VideoTestimonial[] = [
   client(
+    "bradley",
+    "Bradley Clark",
+    "qZgS_yFyfBs",
+    "Second to none. I'm so pleased with your work.",
+    "Work Your Career Wednesday"
+  ),
+  client(
     "scott",
     "Scott Nathan",
     "NbEM3UxrTy0",
     "Very talented and very good, and I recommend them without reservation.",
     "Host of the Bad Decisions Podcast"
   ),
-  client("bradley", "Bradley Clark", "qZgS_yFyfBs", "Second to none. I'm so pleased with your work."),
   client(
     "ivana",
     "Ivana",
