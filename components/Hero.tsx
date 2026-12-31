@@ -23,8 +23,8 @@ export default function Hero() {
 
         <Reveal delay={0.1}>
           <p className="my-7 max-w-[60ch] text-[clamp(16px,1.6vw,19px)] text-[var(--color-muted)]">
-            I run your marketing, from the first video to the booked call, so you
-            can focus on your clients.
+            I make your videos and ads, build your page and set up the follow-up.
+            You focus on your clients.
           </p>
         </Reveal>
 
@@ -34,7 +34,7 @@ export default function Hero() {
               href="#contact"
               className="rounded-[2px] bg-[var(--color-accent)] px-[30px] py-[15px] text-center font-[family-name:var(--font-display)] text-[15px] font-semibold text-white transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-[0_10px_30px_-8px_rgba(255,68,51,0.5)]"
             >
-              Book a 15-minute call
+              Book a free call
             </a>
             <a
               href="#work"
@@ -44,8 +44,25 @@ export default function Hero() {
             </a>
           </div>
           <p className="mt-5 text-[15px] text-[var(--color-muted)]">
-            The call is free. I&apos;ll tell you what I would fix first.
+            15 minutes. Working together starts at €1,500 a month.
           </p>
+          <figure className="mt-9 flex max-w-[52ch] items-center gap-4 border-t border-[var(--color-border)] pt-7">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/stills/scott-face.webp"
+              alt=""
+              className="h-[60px] w-[60px] flex-none rounded-full object-cover"
+            />
+            <div>
+              <blockquote className="font-[family-name:var(--font-display)] text-[17px] font-medium leading-[1.4]">
+                &ldquo;Very talented and very good, and I recommend them without
+                reservation.&rdquo;
+              </blockquote>
+              <figcaption className="mt-1 text-sm text-[var(--color-muted)]">
+                Scott Nathan, Host of the Bad Decisions Podcast
+              </figcaption>
+            </div>
+          </figure>
         </Reveal>
         </div>
 

@@ -8,7 +8,7 @@ npm run dev
 npm run build
 ```
 
-- Texts: in `components/` (Hero, Services, Price, About, InquiryForm)
+- Texts: in `components/` (Hero, Offer, About, Questions, InquiryForm)
 - Videos, client quotes and contact links: `data/projects.ts`
 - Look: `app/globals.css`
 - Silent loops are in `public/clips`, still images in `public/stills`

@@ -105,6 +105,14 @@ export default function InquiryForm() {
             >
               Or message me on WhatsApp
             </a>
+            <figure className="mt-10 border-t border-[var(--color-border)] pt-7 max-lg:hidden">
+              <blockquote className="font-[family-name:var(--font-display)] text-[19px] font-medium leading-[1.35]">
+                &ldquo;Second to none. I&apos;m so pleased with your work.&rdquo;
+              </blockquote>
+              <figcaption className="mt-2 text-sm text-[var(--color-muted)]">
+                Bradley Clark
+              </figcaption>
+            </figure>
           </div>
 
           <div>
@@ -162,10 +170,10 @@ export default function InquiryForm() {
                   />
                 </Field>
 
-                <Field id="message" label="What do you need help with?">
+                <Field id="message" label="What do you need, and when can you talk?">
                   <textarea
                     id="message"
-                    placeholder="More calls, more sales, better videos..."
+                    placeholder="More calls. Tuesday after 3 pm, London time."
                     {...register("message")}
                     className="min-h-[96px] w-full resize-y rounded-[3px] border border-[var(--color-border)] bg-[var(--color-bg)] px-4 py-[14px] text-[16px] outline-none transition-colors focus:border-[var(--color-accent)]"
                   />

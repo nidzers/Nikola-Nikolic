@@ -8,8 +8,8 @@ const NAV_LINKS = [
   { label: "Work", href: "#work" },
   { label: "Ads", href: "#ads" },
   { label: "Clients", href: "#clients" },
-  { label: "What I Do", href: "#system" },
-  { label: "Price", href: "#price" },
+  { label: "What you get", href: "#offer" },
+  { label: "Questions", href: "#questions" },
 ];
 
 export default function Header() {

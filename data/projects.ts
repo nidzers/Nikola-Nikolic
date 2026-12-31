@@ -63,32 +63,27 @@ export const adProjects: Project[] = [
   ad("dog", "Creator style", "Dog harness"),
 ];
 
-export type SystemStep = { number: string; title: string; description: string };
+export type SystemStep = { title: string; description: string };
 
 export const systemSteps: SystemStep[] = [
   {
-    number: "01",
     title: "Your offer",
     description: "We make it clear what you sell and why people should buy it.",
   },
   {
-    number: "02",
     title: "Videos and ads",
     description:
       "You film and I do the rest. No time to film? I can make ads without you on camera.",
   },
   {
-    number: "03",
     title: "Your page",
-    description: "One simple page that turns visitors into calls.",
+    description: "One simple page that turns visitors into calls. I made this one too.",
   },
   {
-    number: "04",
     title: "Follow-up",
     description: "I set up quick replies, so new leads don't sit and wait.",
   },
   {
-    number: "05",
     title: "The numbers",
     description: "Every month we keep what works and drop the rest.",
   },

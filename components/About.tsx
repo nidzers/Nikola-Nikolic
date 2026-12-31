@@ -13,13 +13,7 @@ export default function About() {
               alt="Nikola Nikolić, Founder of Nik Content"
               className="absolute inset-0 h-full w-full object-cover object-[55%_center]"
             />
-            <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(12,12,12,0.85)_2%,transparent_30%,transparent_72%,rgba(12,12,12,0.7))]" />
-            <div className="absolute inset-x-[30px] top-[30px] z-[2] font-[family-name:var(--font-display)] text-[22px] font-medium leading-[1.35] drop-shadow-[0_2px_12px_rgba(0,0,0,0.7)]">
-              Attention is easy.{" "}
-              <span className="text-[var(--color-accent)]">
-                Attention that converts is the work.
-              </span>
-            </div>
+            <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(12,12,12,0.85)_2%,transparent_30%,transparent)]" />
             <div className="relative z-[2]">
               <div className="font-[family-name:var(--font-mono)] text-[13px] uppercase tracking-[0.1em] text-[var(--color-accent)]">
                 Founder — Nik Content
@@ -31,7 +25,6 @@ export default function About() {
           </Reveal>
 
           <Reveal delay={0.1}>
-            <span className="eyebrow">The Story</span>
             <h2 className="my-6 font-[family-name:var(--font-display)] text-[clamp(28px,3.6vw,44px)] font-bold leading-[1.1] tracking-[-0.025em]">
               I&apos;m Nikola. You work directly with me.
             </h2>
@@ -44,9 +37,6 @@ export default function About() {
               So I take care of the whole path, and you talk to me, not to an
               account manager.
             </p>
-            <div className="mt-7 font-[family-name:var(--font-display)] font-semibold text-[var(--color-text)]">
-              — Nikola Nikolić, Founder of Nik Content
-            </div>
           </Reveal>
         </div>
       </div>

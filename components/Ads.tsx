@@ -13,13 +13,11 @@ export default function Ads() {
     <section id="ads" className="pb-[110px] max-md:pb-20">
       <div className="wrap">
         <Reveal className="mb-10 max-w-[60ch]">
-          <span className="eyebrow">Video Ads</span>
           <h2 className="mt-[18px] font-[family-name:var(--font-display)] text-[clamp(30px,4.2vw,50px)] font-bold leading-[1.06] tracking-[-0.025em]">
-            Ads made to sell the product.
+            Ads in five different styles
           </h2>
           <p className="mt-[18px] text-[17px] text-[var(--color-muted)]">
-            Five products, five different styles. We test more than one, so you
-            see what your buyers react to.
+            We test more than one, so you see what your buyers react to.
           </p>
         </Reveal>
 

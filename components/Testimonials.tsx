@@ -71,9 +71,8 @@ export default function Testimonials() {
     <section id="clients" className="py-[110px] max-md:py-20">
       <div className="wrap">
         <Reveal className="mb-14 max-w-[60ch]">
-          <span className="eyebrow">Client Impact</span>
           <h2 className="mt-[18px] font-[family-name:var(--font-display)] text-[clamp(30px,4.2vw,50px)] font-bold leading-[1.06] tracking-[-0.025em]">
-            Don&apos;t take my word for it. Hear theirs.
+            What clients say
           </h2>
         </Reveal>
 
