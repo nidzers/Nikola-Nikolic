@@ -8,7 +8,8 @@ export default function About() {
           <Reveal className="relative flex aspect-[4/5] items-end overflow-hidden rounded-[6px] border border-[var(--color-border)] bg-[linear-gradient(160deg,#191919,#0d0d0d)] p-[30px]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/nikola.png"
+              loading="lazy"
+              src="/nikola.webp"
               alt="Nikola Nikolić, Founder of Nik Content"
               className="absolute inset-0 h-full w-full object-cover object-[55%_center]"
             />
@@ -32,22 +33,16 @@ export default function About() {
           <Reveal delay={0.1}>
             <span className="eyebrow">The Story</span>
             <h2 className="my-6 font-[family-name:var(--font-display)] text-[clamp(28px,3.6vw,44px)] font-bold leading-[1.1] tracking-[-0.025em]">
-              I build content that moves numbers, not just likes.
+              I&apos;m Nikola. You work directly with me.
             </h2>
             <p className="mb-[18px] text-[17px] text-[var(--color-muted)]">
-              Most content stops at &quot;it looks good.&quot; That&apos;s where
-              the growth leaks. A clean post that nobody acts on does nothing for
-              your business.
+              I started with video, and I still make it. But a video on its own
+              doesn&apos;t sell. It is wasted if the page is confusing or nobody
+              answers the lead.
             </p>
             <p className="mb-[18px] text-[17px] text-[var(--color-muted)]">
-              I started Nik Content to close that gap. Every piece is a decision
-              tied to attention, and every bit of attention is tied to a goal.
-              Research first, hooks second, distribution built in from the start.
-            </p>
-            <p className="mb-[18px] text-[17px] text-[var(--color-muted)]">
-              You get the full pipeline under one roof: strategy, scripting,
-              production, and distribution. No handoffs, no diluted vision, no
-              wasted budget.
+              So I take care of the whole path, and you talk to me, not to an
+              account manager.
             </p>
             <div className="mt-7 font-[family-name:var(--font-display)] font-semibold text-[var(--color-text)]">
               — Nikola Nikolić, Founder of Nik Content

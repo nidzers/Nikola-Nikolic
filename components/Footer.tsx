@@ -34,8 +34,7 @@ export default function Footer() {
               NIK CONTENT
             </a>
             <p className="max-w-[34ch] text-[15px] text-[var(--color-muted)]">
-              Content marketing that turns attention into real growth. Founded
-              and run by Nikola Nikolić.
+              Marketing for people with a good offer. Run by Nikola Nikolić.
             </p>
           </div>
 
@@ -66,7 +65,7 @@ export default function Footer() {
 
         <div className="flex flex-wrap justify-between gap-3 pt-[30px] font-[family-name:var(--font-mono)] text-[13px] text-[var(--color-muted)]">
           <span>© 2026 Nik Content — All rights reserved.</span>
-          <span>Built for brands who want growth, not just views.</span>
+          <span>You film. I do the rest.</span>
         </div>
       </div>
     </footer>

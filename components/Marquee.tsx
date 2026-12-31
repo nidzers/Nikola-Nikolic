@@ -1,9 +1,9 @@
 const ITEMS = [
-  "Audience Research",
-  "Content Strategy",
-  "Scripting & Ideation",
-  "Production & Editing",
-  "Multi-Platform Distribution",
+  "Clear Offer",
+  "Short Videos",
+  "Video Ads",
+  "Pages That Sell",
+  "Fast Follow-Up",
 ];
 
 function Row() {
@@ -21,7 +21,7 @@ function Row() {
 
 export default function Marquee() {
   return (
-    <div className="mt-[90px] overflow-hidden border-y border-[var(--color-border)] py-[22px] max-md:mt-[60px]">
+    <div className="mt-0 overflow-hidden border-y border-[var(--color-border)] py-[22px]">
       <div className="animate-marquee flex gap-14 whitespace-nowrap font-[family-name:var(--font-display)] text-lg font-semibold text-[var(--color-muted)]">
         <Row />
         <Row />

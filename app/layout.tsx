@@ -23,16 +23,22 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const host =
+  process.env.URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3000");
+const title = "Nik Content | Marketing for people with a good offer";
+const description =
+  "Nikola Nikolić runs your marketing, from the first video to the booked call.";
+
 export const metadata: Metadata = {
-  title: "Nik Content — Content Marketing That Grows Brands",
-  description:
-    "Nik Content builds content marketing systems that turn attention into real growth for brands. Founded by Nikola Nikolić.",
-  openGraph: {
-    title: "Nik Content — Content Marketing",
-    description:
-      "Content marketing that turns attention into real growth.",
-    type: "website",
-  },
+  metadataBase: new URL(host),
+  title,
+  description,
+  alternates: { canonical: "/" },
+  openGraph: { title, description, type: "website", url: "/" },
+  twitter: { card: "summary_large_image", title, description },
 };
 
 export default function RootLayout({

@@ -6,13 +6,13 @@ export default function Services() {
     <section id="system" className="py-[110px] max-md:py-20">
       <div className="wrap">
         <Reveal className="mb-14 max-w-[60ch]">
-          <span className="eyebrow">The Process</span>
+          <span className="eyebrow">What I Do</span>
           <h2 className="mt-[18px] font-[family-name:var(--font-display)] text-[clamp(30px,4.2vw,50px)] font-bold leading-[1.06] tracking-[-0.025em]">
-            A five-step system, not a service menu.
+            One person for your whole marketing.
           </h2>
           <p className="mt-[18px] text-[17px] text-[var(--color-muted)]">
-            The exact framework that takes a brand from invisible to
-            owning attention in its market.
+            From the first video to the booked call. We start with the part that
+            will help you most.
           </p>
         </Reveal>
 

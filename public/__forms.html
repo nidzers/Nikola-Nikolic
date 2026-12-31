@@ -4,11 +4,11 @@
     <title>Netlify Form Detection</title>
   </head>
   <body>
-    <!-- This hidden static form lets Netlify detect the form at build time.
-         The real form is the React component in InquiryForm.tsx. -->
+    <!-- Lets Netlify detect the form at build time. The real form is components/Contact.tsx. -->
     <form name="contact" netlify netlify-honeypot="bot-field" hidden>
       <input type="text" name="name" />
       <input type="email" name="email" />
+      <input type="text" name="offer" />
       <textarea name="message"></textarea>
       <input name="bot-field" />
     </form>

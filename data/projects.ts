@@ -1,204 +1,140 @@
-export type Metric = {
-  value: string;
-  label: string;
-};
-
 export type Project = {
   id: string;
   tag: string;
   title: string;
-  href: string;
+  tall: boolean;
   thumbnail: string;
-  metrics: Metric[];
+  clip?: string; // short silent loop shown in the card
+  youtube?: string; // opens the YouTube player
+  file?: string; // or plays our own file with sound
 };
 
-const thumb = (id: string) => `https://img.youtube.com/vi/${id}/maxresdefault.jpg`;
-const thumbFallback = (id: string) =>
-  `https://img.youtube.com/vi/${id}/hqdefault.jpg`;
+const short = (id: string, title: string, youtube?: string): Project => ({
+  id,
+  tag: "Short-Form",
+  title,
+  tall: true,
+  thumbnail: `/stills/${id}.webp`,
+  clip: `/clips/${id}.mp4`,
+  youtube,
+  file: youtube ? undefined : `/clips/${id}-full.mp4`,
+});
 
-export { thumbFallback };
+const long = (id: string, title: string, youtube: string, tag = "Long-Form"): Project => ({
+  id,
+  tag,
+  title,
+  tall: false,
+  thumbnail: `/stills/${id}.webp`,
+  youtube,
+});
 
-// PLACEHOLDER portfolio — replace `id` with real public YouTube IDs and update
-// titles/metrics once Nik's videos are public.
-export const longFormProjects: Project[] = [
-  {
-    id: "LHIC7P6Mz1w",
-    tag: "Long-Form Content",
-    title: "David Long",
-    href: "https://youtu.be/LHIC7P6Mz1w",
-    thumbnail: thumb("LHIC7P6Mz1w"),
-    metrics: [
-      { value: "Long-Form", label: "Format" },
-      { value: "16:9", label: "Horizontal" },
-    ],
-  },
-  {
-    id: "VMbIQACw6Pg",
-    tag: "Long-Form Content",
-    title: "Astrum",
-    href: "https://youtu.be/VMbIQACw6Pg",
-    thumbnail: thumb("VMbIQACw6Pg"),
-    metrics: [
-      { value: "Long-Form", label: "Format" },
-      { value: "16:9", label: "Horizontal" },
-    ],
-  },
-  {
-    id: "IRzA3ApaOcI",
-    tag: "Long-Form Content",
-    title: "Transit Flow",
-    href: "https://youtu.be/IRzA3ApaOcI",
-    thumbnail: thumb("IRzA3ApaOcI"),
-    metrics: [
-      { value: "Long-Form", label: "Format" },
-      { value: "16:9", label: "Horizontal" },
-    ],
-  },
-];
+const ad = (id: string, tag: string, title: string): Project => ({
+  id,
+  tag,
+  title,
+  tall: true,
+  thumbnail: `/stills/${id}.webp`,
+  clip: `/clips/${id}.mp4`,
+  file: `/clips/${id}-full.mp4`,
+});
+
+// Shown in the hero
+export const heroProject: Project = short("junny", "Junny Yang");
 
 export const shortFormProjects: Project[] = [
-  {
-    id: "qR-Gjtr09xo",
-    tag: "Short-Form Content",
-    title: "Kevin Levrone Podcast",
-    href: "https://youtube.com/shorts/qR-Gjtr09xo",
-    thumbnail: thumb("qR-Gjtr09xo"),
-    metrics: [
-      { value: "Podcast", label: "Format" },
-      { value: "9:16", label: "Vertical" },
-    ],
-  },
-  {
-    id: "cr4tpzKa_qk",
-    tag: "Short-Form Content",
-    title: "Conor Podcast Trailer",
-    href: "https://youtube.com/shorts/cr4tpzKa_qk",
-    thumbnail: thumb("cr4tpzKa_qk"),
-    metrics: [
-      { value: "Trailer", label: "Format" },
-      { value: "9:16", label: "Vertical" },
-    ],
-  },
-  {
-    id: "WU-NVtKZg6Q",
-    tag: "Short-Form Content",
-    title: "Nick Keys",
-    href: "https://youtube.com/shorts/WU-NVtKZg6Q",
-    thumbnail: thumb("WU-NVtKZg6Q"),
-    metrics: [
-      { value: "Short", label: "Format" },
-      { value: "9:16", label: "Vertical" },
-    ],
-  },
-  {
-    id: "N9Km6rZOIhE",
-    tag: "Short-Form Content",
-    title: "Pep AI",
-    href: "https://youtube.com/shorts/N9Km6rZOIhE",
-    thumbnail: thumb("N9Km6rZOIhE"),
-    metrics: [
-      { value: "Short", label: "Format" },
-      { value: "9:16", label: "Vertical" },
-    ],
-  },
+  short("levrone", "Kevin Levrone Podcast", "qR-Gjtr09xo"),
+  short("conor", "Conor Podcast Trailer", "cr4tpzKa_qk"),
+  short("nick", "Nick Keys", "WU-NVtKZg6Q"),
+  short("pep", "Pep AI", "N9Km6rZOIhE"),
 ];
 
-export type SystemStep = {
-  number: string;
-  title: string;
-  description: string;
-};
+export const longFormProjects: Project[] = [
+  long("david-long", "David Long", "LHIC7P6Mz1w"),
+  long("transit-flow", "Transit Flow", "IRzA3ApaOcI"),
+  long("astrum", "Astrum", "VMbIQACw6Pg", "Long-Form, sample edit"),
+];
+
+export const adProjects: Project[] = [
+  ad("wine", "Street interview", "Wine"),
+  ad("perfume", "Crochet", "Perfume"),
+  ad("milk", "Claymation", "Milk drink"),
+  ad("beetroot", "3D characters", "Beetroot"),
+  ad("dog", "Creator style", "Dog harness"),
+];
+
+export type SystemStep = { number: string; title: string; description: string };
 
 export const systemSteps: SystemStep[] = [
   {
     number: "01",
-    title: "Audience & Market Research",
-    description:
-      "Finding what your audience actually cares about before anything gets made. Data first, content second.",
+    title: "Your offer",
+    description: "We make it clear what you sell and why people should buy it.",
   },
   {
     number: "02",
-    title: "Content Strategy & Positioning",
+    title: "Videos and ads",
     description:
-      "Turning your brand into a clear message and a content plan built to grow attention and trust.",
+      "You film and I do the rest. No time to film? I can make ads without you on camera.",
   },
   {
     number: "03",
-    title: "Scripting & Ideation",
-    description:
-      "Hooks, angles, and narratives designed to stop the scroll and keep people watching.",
+    title: "Your page",
+    description: "One simple page that turns visitors into calls.",
   },
   {
     number: "04",
-    title: "Production & Editing",
-    description:
-      "High-quality short and long-form content that matches premium brands without the bloated budget.",
+    title: "Follow-up",
+    description: "I set up quick replies, so new leads don't sit and wait.",
   },
   {
     number: "05",
-    title: "Distribution & Growth",
-    description:
-      "Publishing across every platform that matters, then reading the data to double down on what works.",
+    title: "The numbers",
+    description: "Every month we keep what works and drop the rest.",
   },
 ];
 
-export type Stat = {
-  value: number;
-  suffix: string;
-  label: string;
-};
+export type VideoTestimonial = Project & { quote: string; role?: string };
 
-// PLACEHOLDER stats — replace with Nik's real numbers.
-export const stats: Stat[] = [
-  { value: 9, suffix: "M+", label: "Total Views Generated" },
-  { value: 25, suffix: "%+", label: "Avg. Engagement Lift" },
-  { value: 40, suffix: "+", label: "Projects Delivered" },
-  { value: 3, suffix: "+ yrs", label: "In Content Marketing" },
-];
+const client = (
+  id: string,
+  title: string,
+  youtube: string,
+  quote: string,
+  role?: string
+): VideoTestimonial => ({
+  id,
+  tag: "Client Testimonial",
+  title,
+  tall: true,
+  thumbnail: `/stills/${id}.webp`,
+  youtube,
+  quote,
+  role,
+});
 
-export type VideoTestimonial = {
-  id: string;
-  name: string;
-  href: string;
-  thumbnail: string;
-};
-
-// Video testimonials — real client videos.
+// Quotes are the clients' own words from these videos.
 export const videoTestimonials: VideoTestimonial[] = [
-  {
-    id: "qZgS_yFyfBs",
-    name: "Bradley Clark",
-    href: "https://youtube.com/shorts/qZgS_yFyfBs",
-    thumbnail: thumb("qZgS_yFyfBs"),
-  },
-  {
-    id: "NbEM3UxrTy0",
-    name: "Scott Nathan",
-    href: "https://youtube.com/shorts/NbEM3UxrTy0",
-    thumbnail: thumb("NbEM3UxrTy0"),
-  },
-  {
-    id: "gnHjtCFYno8",
-    name: "Ivana",
-    href: "https://youtube.com/shorts/gnHjtCFYno8",
-    thumbnail: thumb("gnHjtCFYno8"),
-  },
+  client(
+    "scott",
+    "Scott Nathan",
+    "NbEM3UxrTy0",
+    "Very talented and very good, and I recommend them without reservation.",
+    "Host of the Bad Decisions Podcast"
+  ),
+  client("bradley", "Bradley Clark", "qZgS_yFyfBs", "Second to none. I'm so pleased with your work."),
+  client(
+    "ivana",
+    "Ivana",
+    "gnHjtCFYno8",
+    "You just film yourself and leave the rest to him.",
+    "Translated from Serbian"
+  ),
 ];
 
-export type Testimonial = {
-  quote: string;
-  name: string;
-  role: string;
-  initial: string;
-};
-
-// PLACEHOLDER text testimonials — no longer used (replaced by video testimonials).
-export const testimonials: Testimonial[] = [];
-
-export const SHOWREEL_ID = "";
 export const INSTAGRAM_URL = "https://www.instagram.com/nikolaxnik/";
 export const LINKEDIN_URL =
-  "https://www.linkedin.com/in/nikola-nikolić-35375a1aa/";
+  "https://www.linkedin.com/in/nikola-nikoli%C4%87-35375a1aa/";
 export const TWITTER_URL = "https://x.com/nikolicxnikolaa";
-export const WHATSAPP_URL = "https://wa.me/628751260";
+export const WHATSAPP_URL = "https://wa.me/381628751260?text=Hi%20Nikola%2C%20I%20saw%20your%20site.%20This%20is%20what%20I%20sell%3A%20";
 export const CONTACT_EMAIL = "nikolicxnikola@gmail.com";
